@@ -1,0 +1,97 @@
+.aa {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1175a8;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-top: 30%;
+    margin-left: 30%;    
+}
+
+.aa:hover {
+    background-color: #135fca;
+}
+nav { 
+    /* background-color: #333;  */
+    overflow: hidden; 
+    margin: 0;
+} 
+nav ul { 
+
+    list-style-type: none; 
+    margin:  0; 
+    padding:0 340px;
+} 
+nav li { 
+    float:left;
+} 
+nav li a { 
+    display: block; 
+    color: rgb(7, 7, 68);
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center; 
+    padding: 0 16px; 
+    text-decoration: none; 
+} 
+nav li a:hover { 
+    background-color: #111; 
+    color: white;
+} 
+header { 
+    background-image: linear-gradient(rgba(255, 255, 255, 0.3),rgba(0,0,0,0.5)),url(./bg.jpeg);
+    /* Replace with your image path */ 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px; 
+    /* Adjust height as needed */ 
+    padding-top: 30px; 
+    margin-bottom: 30px;
+} 
+.header-content { 
+    text-align: center; 
+    color: white; 
+} 
+ .header-content h1, 
+p { 
+    margin-bottom: 30px; 
+} 
+.button { 
+    background-color: rgb(3, 7, 60); 
+    color: white; 
+    border: solid 2px white; 
+    cursor: pointer; 
+    padding: 10px 20px; 
+    text-align: center; 
+    text-decoration: none; 
+    margin: 0 10px; 
+    border-radius: 10px; 
+}
+.button:hover { 
+background-color: black; 
+} 
+footer { 
+    text-align: center; 
+    padding: 20px; 
+    background-color: #f0f0f0; 
+} 
+ 
+footer p { 
+    margin: 0; 
+} 
+footer a { 
+    color: #333; 
+    text-decoration: none; 
+}
+.card-container { 
+    width: 100%; 
+    margin: 40px;
+} 
+.card { 
+    width: 200px; 
+    height: 150px; 
+    background-color: #f0f0f0; 
+    margin: 10px; 
+    float: left; 
+} 
